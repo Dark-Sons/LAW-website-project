@@ -1,0 +1,31 @@
+---
+title: "Sudan Summative"
+subtitle: "International Humanitarian Law and Humanitarian Advocacy"
+---
+
+::: {.hero}
+# Sudan Summative
+
+This website explains the conflict in Sudan through international humanitarian law and humanitarian advocacy. It focuses on civilian protection, humanitarian access, and the work of Doctors Without Borders / Médecins Sans Frontières (MSF).
+:::
+
+## Project Overview
+
+The war in Sudan started in April 2023 between two main groups: the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF). Since then, civilians have suffered badly. Many people have been killed, forced to leave their homes, and blocked from getting food, water, and medicine.
+
+This project has three main goals:
+
+1. Explain the legal issues connected to the conflict in Sudan.
+2. Identify how civilians are affected by the war.
+3. Show how humanitarian organizations such as MSF help people during conflict.
+
+::: {.callout-box}
+This website is designed for students, teachers, families, and community members. The language is clear and educational so people without prior knowledge of Sudan can understand the crisis.
+:::
+
+## Main Sections
+
+- **Legal Brief:** Explains attacks on civilians and obstruction of humanitarian aid under international humanitarian law.
+- **Advocacy:** Explains the purpose and audience of the humanitarian advocacy campaign.
+- **Reflection:** Discusses the limits of citizen action and international justice.
+- **References:** Lists the sources used for research.

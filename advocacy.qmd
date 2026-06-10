@@ -1,0 +1,21 @@
+---
+title: "Part 2: Humanitarian Advocacy"
+---
+
+## Legal Rigor
+
+This project uses international humanitarian law as the legal framework for analyzing the conflict in Sudan. The analysis references the Geneva Conventions and the Rome Statute of the International Criminal Court. The project explains how deliberate attacks on civilians and the obstruction of humanitarian aid may constitute war crimes under international law. These legal principles are applied to documented events reported by the United Nations, Amnesty International, and other credible organizations.
+
+## Contextual Accuracy
+
+This project accurately identifies the main actors in the conflict, including the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF). It explains that the conflict began in April 2023 and has led to widespread displacement, humanitarian suffering, and violations of international law. Information is based on current reports from reliable sources, including the United Nations, Amnesty International, and the Council on Foreign Relations.
+
+## Audience-Targeted Design
+
+This humanitarian advocacy campaign is designed for students, teachers, families, and community members. The language is clear, accessible, and educational so people without prior knowledge of Sudan can understand the crisis. This website format allows visitors to learn about the conflict, understand the legal issues involved, and explore the work of Doctors Without Borders / MSF.
+
+The campaign encourages awareness and support of humanitarian assistance while remaining informative and easy to understand.
+
+::: {.callout-box}
+**Audience action:** Learn about the crisis, share reliable information, and support humanitarian organizations that provide emergency medical care and aid to civilians.
+:::

@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "Sudan Summative"
+  site-url: "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: legal-brief.qmd
+        text: Legal Brief
+      - href: advocacy.qmd
+        text: Advocacy
+      - href: reflection.qmd
+        text: Reflection
+      - href: references.qmd
+        text: References
+  page-footer:
+    left: "Sudan Summative Project"
+    right: "Built with Quarto and GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
